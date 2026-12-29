@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">股息记</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">看板</string>
+    <string name="nav_dividends">流水</string>
+    <string name="nav_portfolio">持仓</string>
+    <string name="nav_calendar">日历</string>
+    <string name="nav_settings">设置</string>
+
+    <!-- Common -->
+    <string name="action_add">新增</string>
+    <string name="action_save">保存</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_delete">删除</string>
+    <string name="action_edit">编辑</string>
+    <string name="action_close">关闭</string>
+    <string name="action_confirm">确认</string>
+    <string name="action_load_sample">载入示例组合</string>
+    <string name="action_all">全部</string>
+    <string name="action_search">搜索股票代码或名称</string>
+
+    <!-- Markets -->
+    <string name="market_my">马股</string>
+    <string name="market_hk">港股</string>
+    <string name="market_cn">A股</string>
+    <string name="market_sg">新股</string>
+    <string name="market_us">美股</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">股息总览</string>
+    <string name="dashboard_net_received">%1$d年税后股息</string>
+    <string name="dashboard_gross_label">税前总额</string>
+    <string name="dashboard_tax_label">预扣税额</string>
+    <string name="dashboard_monthly_avg">月均股息</string>
+    <string name="dashboard_all_time">累计税后</string>
+    <string name="dashboard_portfolio_yoc">组合成本股息率</string>
+    <string name="dashboard_upcoming_year">%1$d年待派息</string>
+    <string name="dashboard_annual_goal">年度股息目标</string>
+    <string name="dashboard_goal_achieved">已完成 %1$.1f%%</string>
+    <string name="dashboard_edit_goal">修改目标</string>
+    <string name="dashboard_monthly_chart_title">%1$d年月度股息分布</string>
+    <string name="dashboard_yoy_chart_title">历年股息同比趋势</string>
+    <string name="dashboard_allocation_title">个股股息占比</string>
+    <string name="dashboard_upcoming_title">即将派息</string>
+    <string name="dashboard_empty_title">开始记录你的被动现金流</string>
+    <string name="dashboard_empty_subtitle">添加第一笔股息流水，或载入马股/港股/A股/新股示例组合，立即体验多币种图表与 YOC 分析。</string>
+    <string name="dashboard_month_selected">%1$s：%2$s（共 %3$d 笔）</string>
+
+    <!-- Dividends Ledger -->
+    <string name="dividends_title">股息流水</string>
+    <string name="dividends_add">记一笔股息</string>
+    <string name="dividends_edit">编辑股息记录</string>
+    <string name="dividends_status_received">已到账</string>
+    <string name="dividends_status_upcoming">待派息</string>
+    <string name="dividends_empty">当前筛选条件下暂无股息记录。</string>
+    <string name="dividends_delete_confirm_title">删除股息记录？</string>
+    <string name="dividends_delete_confirm_body">确定要删除 %1$s（%2$s）的这条股息记录吗？</string>
+    <string name="dividends_mark_received">标为已到账</string>
+    <string name="dividends_net_short">税后</string>
+    <string name="dividends_tax_short">税 %1$.1f%%</string>
+    <string name="dividends_ex_date_prefix">除息：%1$s</string>
+    <string name="dividends_pay_date_prefix">派息：%1$s</string>
+
+    <!-- Dividend Form -->
+    <string name="form_select_holding">关联已有持仓（可选）</string>
+    <string name="form_manual_entry">自定义录入（不关联持仓）</string>
+    <string name="form_ticker">股票代码（如 1155.KL）</string>
+    <string name="form_stock_name">股票名称</string>
+    <string name="form_market">市场</string>
+    <string name="form_currency">币种</string>
+    <string name="form_entry_mode">金额录入方式</string>
+    <string name="form_mode_per_share">每股股息 × 持股数</string>
+    <string name="form_mode_total">直接填税前总额</string>
+    <string name="form_shares">持股数量</string>
+    <string name="form_dps">每股股息</string>
+    <string name="form_gross_amount">税前总金额</string>
+    <string name="form_tax_rate">预扣税率（%）</string>
+    <string name="form_tax_amount">预扣税额</string>
+    <string name="form_net_preview">税后实得预览</string>
+    <string name="form_ex_date">除息日（可选）</string>
+    <string name="form_pay_date">派息日</string>
+    <string name="form_status">状态</string>
+    <string name="form_remind">开启派息提醒</string>
+    <string name="form_notes">备注</string>
+    <string name="form_error_required">请填写股票代码、名称、派息日及有效的正数金额。</string>
+
+    <!-- Portfolio / Holdings -->
+    <string name="portfolio_title">持仓与股息率</string>
+    <string name="portfolio_add">新增持仓</string>
+    <string name="portfolio_edit">编辑持仓</string>
+    <string name="portfolio_total_cost">总持仓成本</string>
+    <string name="portfolio_ttm_dividends">近12个月净股息</string>
+    <string name="portfolio_avg_yoc">综合成本股息率</string>
+    <string name="portfolio_shares_cost">%1$s 股 @ %2$s</string>
+    <string name="portfolio_cost_label">成本</string>
+    <string name="portfolio_ttm_label">近12月股息</string>
+    <string name="portfolio_yoc_label">成本股息率 YOC</string>
+    <string name="portfolio_all_time_return">累计股息回报</string>
+    <string name="portfolio_avg_cost_input">每股平均成本</string>
+    <string name="portfolio_empty">暂无持仓记录。添加持股数量与成本后即可自动计算成本股息率（YOC）。</string>
+    <string name="portfolio_delete_confirm_title">删除持仓？</string>
+    <string name="portfolio_delete_confirm_body">确定删除 %1$s（%2$s）吗？历史股息流水仍会被保留。</string>
+    <string name="portfolio_add_dividend_for">记录此股股息</string>
+    <string name="portfolio_history_title">历史派息记录</string>
+    <string name="portfolio_no_history">该持仓暂无已记录的股息。</string>
+
+    <!-- Calendar -->
+    <string name="calendar_title">股息日历</string>
+    <string name="calendar_legend_pay">派息日</string>
+    <string name="calendar_legend_ex">除息日</string>
+    <string name="calendar_month_summary">本月预计/实得：%1$s（%2$d 项事件）</string>
+    <string name="calendar_selected_day_events">%1$s 当日事件</string>
+    <string name="calendar_all_month_events">%1$s 全部股息事件</string>
+    <string name="calendar_no_events_day">该日期暂无除息或派息安排。</string>
+    <string name="calendar_no_events_month">本月暂无除息或派息安排。</string>
+    <string name="calendar_event_pay">派息日</string>
+    <string name="calendar_event_ex">除息日</string>
+
+    <!-- Settings -->
+    <string name="settings_title">设置</string>
+    <string name="settings_section_general">通用与显示</string>
+    <string name="settings_base_currency">汇总主币种</string>
+    <string name="settings_annual_goal">年度股息目标</string>
+    <string name="settings_language">应用语言</string>
+    <string name="settings_lang_zh">简体中文</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_theme">外观主题</string>
+    <string name="settings_theme_system">跟随系统</string>
+    <string name="settings_theme_light">浅色模式</string>
+    <string name="settings_theme_dark">深色模式</string>
+
+    <string name="settings_section_fx">汇率管理（实时与手动）</string>
+    <string name="settings_fx_refresh">刷新实时汇率</string>
+    <string name="settings_fx_refreshing">正在获取…</string>
+    <string name="settings_fx_last_updated">更新时间：%1$s</string>
+    <string name="settings_fx_default_hint">当前使用内置默认汇率（点击刷新可联网获取最新汇率）</string>
+    <string name="settings_fx_edit_title">手动设置 %1$s 汇率</string>
+    <string name="settings_fx_edit_label">1 %1$s = ? MYR</string>
+
+    <string name="settings_section_reminders">派息与除息提醒</string>
+    <string name="settings_reminders_enable">开启本地通知提醒</string>
+    <string name="settings_reminders_days">提前提醒天数</string>
+    <string name="settings_reminders_days_value">提前 %1$d 天</string>
+    <string name="settings_reminders_same_day">当天提醒</string>
+    <string name="settings_reminders_test">发送测试通知</string>
+
+    <string name="settings_section_drive">Google Drive 云同步（appDataFolder）</string>
+    <string name="settings_drive_desc">将所有持仓、股息流水与设置私密备份到 Google Drive 隐藏应用空间，不占用 Drive 可见文件列表。</string>
+    <string name="settings_drive_connected">已授权：%1$s</string>
+    <string name="settings_drive_not_connected">尚未连接</string>
+    <string name="settings_drive_last_backup">上次云端备份：%1$s</string>
+    <string name="settings_drive_backup_now">立即备份到 Drive</string>
+    <string name="settings_drive_restore_now">从 Drive 恢复</string>
+    <string name="settings_drive_auto_backup">每日自动后台备份</string>
+    <string name="settings_drive_disconnect">解除连接</string>
+    <string name="settings_drive_setup_hint">需在 Google Cloud Console 配置此应用的 Android OAuth Client ID（含 SHA-1），详见 GOOGLE_DRIVE_SETUP.md。</string>
+
+    <string name="settings_section_local_backup">本地备份与导入导出</string>
+    <string name="settings_export_json">导出完整备份（JSON）</string>
+    <string name="settings_import_json">导入完整备份（JSON）</string>
+    <string name="settings_export_csv">导出股息明细（CSV / Excel）</string>
+    <string name="settings_import_csv">导入股息明细（CSV）</string>
+
+    <string name="settings_section_data">示例与重置</string>
+    <string name="settings_clear_data">清空所有本地数据</string>
+    <string name="settings_clear_confirm_title">确认清空全部数据？</string>
+    <string name="settings_clear_confirm_body">此操作将永久删除本地全部持仓和股息流水，建议先导出备份。</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">股息提醒</string>
+    <string name="notification_channel_desc">除息日与派息日即将到来时的本地通知提醒</string>
+    <string name="notification_payout_title">派息提醒：%1$s（%2$s）</string>
+    <string name="notification_payout_today">今日预计派息到账：%1$s</string>
+    <string name="notification_payout_soon">距派息日（%3$s）还有 %1$d 天，预计 %2$s</string>
+    <string name="notification_exdate_title">除息提醒：%1$s（%2$s）</string>
+    <string name="notification_exdate_today">今天是除息日，请注意持仓变动。</string>
+    <string name="notification_exdate_soon">距除息日（%2$s）还有 %1$d 天。</string>
+    <string name="notification_test_title">股息记提醒已就绪</string>
+    <string name="notification_test_body">当即将迎来除息日或派息日时，系统会自动为你推送通知。</string>
+
+    <!-- Messages -->
+    <string name="msg_fx_updated">实时汇率已更新（来源：%1$s）</string>
+    <string name="msg_fx_failed">汇率更新失败：%1$s</string>
+    <string name="msg_drive_backup_ok">已将 %1$d 项持仓和 %2$d 笔股息备份至 Google Drive</string>
+    <string name="msg_drive_restore_ok">已从 Google Drive 恢复 %1$d 项持仓和 %2$d 笔股息</string>
+    <string name="msg_drive_no_backup">Google Drive 应用空间中暂未找到备份文件。</string>
+    <string name="msg_drive_oauth_help">当前安装包签名尚未在 Google Cloud Console 配置 OAuth 客户端，请参阅 GOOGLE_DRIVE_SETUP.md 添加 SHA-1 凭证。</string>
+    <string name="msg_export_ok">备份文件导出成功</string>
+    <string name="msg_import_json_ok">成功恢复 %1$d 项持仓与 %2$d 笔股息</string>
+    <string name="msg_import_csv_ok">成功从 CSV 导入 %1$d 笔股息记录</string>
+    <string name="msg_sample_loaded">已载入马股/港股/A股/新股示例组合</string>
+    <string name="msg_test_notif_sent">已发送测试通知</string>
+    <string name="msg_test_notif_denied">未授予通知权限，请在系统设置中开启</string>
+</resources>

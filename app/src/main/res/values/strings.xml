@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DiviTrack</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Overview</string>
+    <string name="nav_dividends">Dividends</string>
+    <string name="nav_portfolio">Portfolio</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common -->
+    <string name="action_add">Add</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_close">Close</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_load_sample">Load Sample Portfolio</string>
+    <string name="action_all">All</string>
+    <string name="action_search">Search ticker or stock name</string>
+
+    <!-- Markets -->
+    <string name="market_my">Bursa MY</string>
+    <string name="market_hk">HKEX</string>
+    <string name="market_cn">China A</string>
+    <string name="market_sg">SGX</string>
+    <string name="market_us">US</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Dividend Overview</string>
+    <string name="dashboard_net_received">Net Dividends (%1$d)</string>
+    <string name="dashboard_gross_label">Gross</string>
+    <string name="dashboard_tax_label">Withholding Tax</string>
+    <string name="dashboard_monthly_avg">Monthly Avg</string>
+    <string name="dashboard_all_time">All-Time Net</string>
+    <string name="dashboard_portfolio_yoc">Portfolio YOC</string>
+    <string name="dashboard_upcoming_year">Upcoming (%1$d)</string>
+    <string name="dashboard_annual_goal">Annual Goal</string>
+    <string name="dashboard_goal_achieved">%1$.1f%% achieved</string>
+    <string name="dashboard_edit_goal">Edit Goal</string>
+    <string name="dashboard_monthly_chart_title">Monthly Dividends (%1$d)</string>
+    <string name="dashboard_yoy_chart_title">Year-over-Year Growth</string>
+    <string name="dashboard_allocation_title">Top Contributors</string>
+    <string name="dashboard_upcoming_title">Upcoming Payouts</string>
+    <string name="dashboard_empty_title">Start tracking your dividends</string>
+    <string name="dashboard_empty_subtitle">Add your first dividend payout or load a sample MY/HK/CN/SG portfolio to explore charts and YOC.</string>
+    <string name="dashboard_month_selected">%1$s: %2$s (%3$d payouts)</string>
+
+    <!-- Dividends Ledger -->
+    <string name="dividends_title">Dividend Ledger</string>
+    <string name="dividends_add">Add Dividend</string>
+    <string name="dividends_edit">Edit Dividend</string>
+    <string name="dividends_status_received">Received</string>
+    <string name="dividends_status_upcoming">Upcoming</string>
+    <string name="dividends_empty">No dividend records match your filters.</string>
+    <string name="dividends_delete_confirm_title">Delete Dividend?</string>
+    <string name="dividends_delete_confirm_body">Remove %1$s (%2$s) dividend record?</string>
+    <string name="dividends_mark_received">Mark Received</string>
+    <string name="dividends_net_short">Net</string>
+    <string name="dividends_tax_short">Tax %1$.1f%%</string>
+    <string name="dividends_ex_date_prefix">Ex: %1$s</string>
+    <string name="dividends_pay_date_prefix">Pay: %1$s</string>
+
+    <!-- Dividend Form -->
+    <string name="form_select_holding">Link Existing Holding (Optional)</string>
+    <string name="form_manual_entry">Custom / Unlinked Stock</string>
+    <string name="form_ticker">Ticker Symbol (e.g. 1155.KL)</string>
+    <string name="form_stock_name">Stock Name</string>
+    <string name="form_market">Market</string>
+    <string name="form_currency">Currency</string>
+    <string name="form_entry_mode">Amount Entry Mode</string>
+    <string name="form_mode_per_share">Per Share × Shares</string>
+    <string name="form_mode_total">Total Gross Amount</string>
+    <string name="form_shares">Shares</string>
+    <string name="form_dps">Dividend / Share</string>
+    <string name="form_gross_amount">Gross Amount</string>
+    <string name="form_tax_rate">Withholding Tax (%)</string>
+    <string name="form_tax_amount">Tax Amount</string>
+    <string name="form_net_preview">Net Payout Preview</string>
+    <string name="form_ex_date">Ex-Dividend Date (Optional)</string>
+    <string name="form_pay_date">Payment Date</string>
+    <string name="form_status">Status</string>
+    <string name="form_remind">Enable Payout Reminder</string>
+    <string name="form_notes">Notes</string>
+    <string name="form_error_required">Please enter ticker, name, payment date, and a positive amount.</string>
+
+    <!-- Portfolio / Holdings -->
+    <string name="portfolio_title">Holdings &amp; YOC</string>
+    <string name="portfolio_add">Add Holding</string>
+    <string name="portfolio_edit">Edit Holding</string>
+    <string name="portfolio_total_cost">Total Cost Basis</string>
+    <string name="portfolio_ttm_dividends">TTM Net Dividends</string>
+    <string name="portfolio_avg_yoc">Portfolio YOC</string>
+    <string name="portfolio_shares_cost">%1$s shares @ %2$s</string>
+    <string name="portfolio_cost_label">Cost</string>
+    <string name="portfolio_ttm_label">TTM Div</string>
+    <string name="portfolio_yoc_label">YOC</string>
+    <string name="portfolio_all_time_return">Total Div Return</string>
+    <string name="portfolio_avg_cost_input">Average Cost / Share</string>
+    <string name="portfolio_empty">No holdings yet. Add your stocks to track cost basis and Yield on Cost (YOC).</string>
+    <string name="portfolio_delete_confirm_title">Delete Holding?</string>
+    <string name="portfolio_delete_confirm_body">Delete %1$s (%2$s)? Past dividend records will be kept.</string>
+    <string name="portfolio_add_dividend_for">Record Dividend</string>
+    <string name="portfolio_history_title">Dividend History</string>
+    <string name="portfolio_no_history">No dividends recorded for this holding yet.</string>
+
+    <!-- Calendar -->
+    <string name="calendar_title">Dividend Calendar</string>
+    <string name="calendar_legend_pay">Payment Date</string>
+    <string name="calendar_legend_ex">Ex-Dividend Date</string>
+    <string name="calendar_month_summary">Month Total: %1$s (%2$d events)</string>
+    <string name="calendar_selected_day_events">Events on %1$s</string>
+    <string name="calendar_all_month_events">All Events in %1$s</string>
+    <string name="calendar_no_events_day">No dividend events on this date.</string>
+    <string name="calendar_no_events_month">No ex-dividend or payout dates in this month.</string>
+    <string name="calendar_event_pay">Payout</string>
+    <string name="calendar_event_ex">Ex-Date</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_general">General &amp; Display</string>
+    <string name="settings_base_currency">Base Currency</string>
+    <string name="settings_annual_goal">Annual Dividend Goal</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_lang_zh">简体中文</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+
+    <string name="settings_section_fx">Exchange Rates (Live &amp; Custom)</string>
+    <string name="settings_fx_refresh">Refresh Live Rates</string>
+    <string name="settings_fx_refreshing">Updating…</string>
+    <string name="settings_fx_last_updated">Updated: %1$s</string>
+    <string name="settings_fx_default_hint">Using built-in default rates (tap Refresh for live FX)</string>
+    <string name="settings_fx_edit_title">Edit Rate for %1$s</string>
+    <string name="settings_fx_edit_label">1 %1$s = ? MYR</string>
+
+    <string name="settings_section_reminders">Payout Reminders</string>
+    <string name="settings_reminders_enable">Enable Local Notifications</string>
+    <string name="settings_reminders_days">Notify Before Event</string>
+    <string name="settings_reminders_days_value">%1$d day(s) before</string>
+    <string name="settings_reminders_same_day">Same day</string>
+    <string name="settings_reminders_test">Send Test Notification</string>
+
+    <string name="settings_section_drive">Google Drive Sync (appDataFolder)</string>
+    <string name="settings_drive_desc">Privately back up and restore your database in your hidden Google Drive appDataFolder.</string>
+    <string name="settings_drive_connected">Connected: %1$s</string>
+    <string name="settings_drive_not_connected">Not connected</string>
+    <string name="settings_drive_last_backup">Last Drive backup: %1$s</string>
+    <string name="settings_drive_backup_now">Backup to Drive</string>
+    <string name="settings_drive_restore_now">Restore from Drive</string>
+    <string name="settings_drive_auto_backup">Daily Auto-Backup (Wi-Fi / Mobile)</string>
+    <string name="settings_drive_disconnect">Disconnect</string>
+    <string name="settings_drive_setup_hint">Requires Android OAuth Client ID (SHA-1) configured in Google Cloud Console. See GOOGLE_DRIVE_SETUP.md.</string>
+
+    <string name="settings_section_local_backup">Local Import &amp; Export</string>
+    <string name="settings_export_json">Export Full Backup (JSON)</string>
+    <string name="settings_import_json">Import Full Backup (JSON)</string>
+    <string name="settings_export_csv">Export Dividends (CSV)</string>
+    <string name="settings_import_csv">Import Dividends (CSV)</string>
+
+    <string name="settings_section_data">Demo &amp; Reset</string>
+    <string name="settings_clear_data">Clear All Local Data</string>
+    <string name="settings_clear_confirm_title">Clear All Data?</string>
+    <string name="settings_clear_confirm_body">This will permanently remove all local holdings and dividend records.</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">Dividend Reminders</string>
+    <string name="notification_channel_desc">Alerts for upcoming dividend ex-dates and payouts</string>
+    <string name="notification_payout_title">Dividend Payout: %1$s (%2$s)</string>
+    <string name="notification_payout_today">Expected payout today: %1$s</string>
+    <string name="notification_payout_soon">Payout in %1$d day(s) on %3$s: %2$s</string>
+    <string name="notification_exdate_title">Ex-Dividend Alert: %1$s (%2$s)</string>
+    <string name="notification_exdate_today">Today is the ex-dividend date.</string>
+    <string name="notification_exdate_soon">Ex-dividend date in %1$d day(s) (%2$s).</string>
+    <string name="notification_test_title">DiviTrack Reminder Active</string>
+    <string name="notification_test_body">You will receive alerts ahead of upcoming ex-dividend and payout dates.</string>
+
+    <!-- Messages -->
+    <string name="msg_fx_updated">Exchange rates updated (%1$s)</string>
+    <string name="msg_fx_failed">Failed to refresh rates: %1$s</string>
+    <string name="msg_drive_backup_ok">Backed up %1$d holdings &amp; %2$d dividends to Google Drive</string>
+    <string name="msg_drive_restore_ok">Restored %1$d holdings &amp; %2$d dividends from Google Drive</string>
+    <string name="msg_drive_no_backup">No backup found in Google Drive appDataFolder yet.</string>
+    <string name="msg_drive_oauth_help">Google Drive OAuth is not configured for this APK signature yet. See GOOGLE_DRIVE_SETUP.md to add your Android SHA-1 OAuth client ID.</string>
+    <string name="msg_export_ok">Backup exported successfully</string>
+    <string name="msg_import_json_ok">Restored %1$d holdings &amp; %2$d dividends</string>
+    <string name="msg_import_csv_ok">Imported %1$d dividend records from CSV</string>
+    <string name="msg_sample_loaded">Sample MY/HK/CN/SG portfolio loaded</string>
+    <string name="msg_test_notif_sent">Test notification sent</string>
+    <string name="msg_test_notif_denied">Notification permission not granted</string>
+</resources>

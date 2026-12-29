@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Rising dividend bars -->
+    <path
+        android:fillColor="#A7F3D0"
+        android:pathData="M31,64 L39,64 L39,74 L31,74 Z" />
+    <path
+        android:fillColor="#6EE7B7"
+        android:pathData="M44,54 L52,54 L52,74 L44,74 Z" />
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M57,46 L65,46 L65,74 L57,74 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M70,36 L78,36 L78,74 L70,74 Z" />
+    <!-- Upward trend line -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M32,54 L48,44 L61,38 L76,27" />
+    <!-- Arrow head -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M69,27 L76,27 L76,34" />
+</vector>
